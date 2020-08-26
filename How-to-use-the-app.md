@@ -1,0 +1,3 @@
+1. Add a folder which contains images. Currently there is only support for `png/jp(e)g`, other files will be ignored.
+2. On the home screen, you should now see your images being displayed. You can click the images to copy them or by using enter when an image is focussed.
+3. If you are looking for a specific emote, click the search or press `Shift` + `7` to focus the search. Once you start typing, the images will be filtered based on their file name. Soon you'll be able to change the filename through the app, which is recommended as there are stats on the usage of the images. By changing in app, you can preserve the state.
